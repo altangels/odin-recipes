@@ -1,5 +1,5 @@
-# odin-recipes
-Odin website project.
+# altangels-recipes
+Altangels website project.
 
 Practicing HTML skills by making a simple recipe website :)
 In This Project, I'm practicing:
