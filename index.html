@@ -3,19 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
     <title>Altangels Recipes</title>
 </head>
 <body>
-    <h1>Altangels Recipes Website</h1>
-    <img src="images/allrecipes.png" alt="allrecipes website logo" height="100">
-    <p>All recipes here are sourced from <a href="https://www.allrecipes.com/" target="_blank" rel="noreferrer">Allrecipes' website</a>.</p>
-    <p>Here are some recipes:</p>
-    <ul>
-        <li><a href="recipes/strawberry-burrata-salad.html">Strawberry Burrata Salad</a></li>
-        <li><a href="recipes/oatmeal-pancakes.html">Oatmeal Pancake</a></li>
-        <li><a href="recipes/beef-miso-ramen.html">Beef Miso Ramen</a></li>
-        <li>Others coming soon...</li>
-    </ul>
-    <p>Coded with love by <a href="https://github.com/altangels" target="_blank" rel="noreferrer">Altangels</a> for odin project</p>
+    <div id="title">
+        <h1>Altangels Recipes Website</h1>
+    </div>
+    <div class="container">
+        <img src="images/allrecipes.png" alt="allrecipes website logo" height="100">
+        <p>All recipes here are sourced from <a href="https://www.allrecipes.com/" target="_blank" rel="noreferrer">Allrecipes' website</a>.</p>
+        <p>Here are some recipes:</p>
+        <div class="wrapper">
+        <ul class="block">
+            <li class="cards"><a href="recipes/strawberry-burrata-salad.html">Strawberry Burrata Salad</a></li>
+            <li class="cards"><a href="recipes/oatmeal-pancakes.html">Oatmeal Pancake</a></li>
+            <li class="cards"><a href="recipes/beef-miso-ramen.html">Beef Miso Ramen</a></li>
+            <li class="cards">Others coming soon...</li>
+        </ul>
+        </div>
+    </div>
+    <div id="footer">
+        <p>Coded with love by <a href="https://github.com/altangels" target="_blank" rel="noreferrer">Altangels</a> for odin project</p>
+    </div>
 </body>
 </html>
